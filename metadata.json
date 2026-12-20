@@ -1,0 +1,6 @@
+{
+  "name": "Luma Home",
+  "description": "Smooth Android home launcher with rounded squircle icon packs, frosted glass dock, smart folders, spotlight search, control center, and fluid spring animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
